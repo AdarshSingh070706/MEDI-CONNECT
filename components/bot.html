@@ -1,0 +1,59 @@
+<!-- components/bot.html -->
+
+<section class="medical-bot-page" id="medical-bot-page">
+
+    <!-- Header -->
+    <div class="medical-bot-page-header">
+        <h2 class="medical-bot-page-title">AI Medical Assistant</h2>
+        <p class="medical-bot-page-subtitle">
+            Describe your symptoms & get a triage assessment
+        </p>
+    </div>
+
+    <div class="container">
+        <div class="medical-bot-container">
+
+            <!-- ============================
+                 LEFT: SYMPTOM CHECKLIST PANEL
+                 ============================ -->
+            <div class="symptom-selection" id="symptom-selection">
+                <h3 class="symptom-selection-title">Select Your Symptoms</h3>
+                <div id="symptom-categories">
+                    <!-- Dynamic import from symptoms.html -->
+                </div>
+
+                <div class="medical-bot-actions">
+                    <button class="btn btn-primary" id="submit-symptoms-btn">Analyze Symptoms</button>
+                    <button class="btn btn-secondary" id="clear-symptoms-btn">Clear Selection</button>
+                </div>
+            </div>
+
+
+            <!-- ============================
+                 RIGHT: TRIAGE CHAT PANEL
+                 ============================ -->
+            <div class="medical-chat-container">
+
+                <!-- Chat Header -->
+                <div class="medical-chat-header">
+                    AI Symptom Checker
+                </div>
+
+                <!-- Messages Area -->
+                <div class="medical-chat-messages" id="medical-chat-messages">
+                    <!-- Messages will be injected here -->
+                </div>
+
+                <!-- Chat Input -->
+                <div class="medical-chat-input">
+                    <input type="text" id="medical-chat-input" placeholder="Describe your symptoms…">
+                    <button id="send-medical-message">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>

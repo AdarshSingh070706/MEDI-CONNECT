@@ -1,0 +1,178 @@
+<!-- components/modals.html -->
+
+<!-- ============================
+     LOGIN / AUTHENTICATION MODAL
+     ============================ -->
+<div class="modal" id="auth-modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title">Welcome Back</h2>
+            <button class="close-modal" id="close-auth-modal">&times;</button>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <div class="tab active" data-tab="login-tab">Login</div>
+            <div class="tab" data-tab="signup-tab">Signup</div>
+        </div>
+
+        <!-- Login Form -->
+        <div class="tab-content active" id="login-tab">
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="login-email" placeholder="Enter email">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" id="login-password" placeholder="Enter password">
+            </div>
+
+            <button class="btn btn-primary btn-large" id="login-btn">Login</button>
+
+            <div class="form-footer">
+                <a href="#">Forgot your password?</a>
+            </div>
+        </div>
+
+        <!-- Signup Form -->
+        <div class="tab-content" id="signup-tab">
+            <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="signup-name" placeholder="Enter full name">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="signup-email" placeholder="Enter email">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Create Password</label>
+                <input type="password" class="form-control" id="signup-password" placeholder="Enter password">
+            </div>
+
+            <button class="btn btn-secondary btn-large" id="signup-btn">Create Account</button>
+        </div>
+    </div>
+</div>
+
+
+<!-- ============================
+     LOCATION ACCESS MODAL
+     ============================ -->
+<div class="location-modal" id="location-modal">
+    <div class="location-modal-content">
+
+        <div class="location-modal-header">
+            <h2 class="location-modal-title">Allow Location Access</h2>
+            <button class="close-location-modal" id="close-location-modal">&times;</button>
+        </div>
+
+        <div class="location-info">
+            <p>To find nearby hospitals & doctors, we need to access your current location.</p>
+        </div>
+
+        <div class="map-container">
+            <p>Location Preview</p>
+        </div>
+
+        <div class="location-actions">
+            <button class="btn btn-primary" id="allow-location">Allow</button>
+            <button class="btn btn-secondary" id="deny-location">Deny</button>
+        </div>
+    </div>
+</div>
+
+
+<!-- ============================
+     CALL MODAL (DIAL PAD)
+     ============================ -->
+<div class="call-modal" id="call-modal">
+    <div class="call-modal-content">
+
+        <div class="call-modal-header">
+            <h2 class="call-modal-title">Emergency Call</h2>
+            <button class="close-call-modal" id="close-call-modal">&times;</button>
+        </div>
+
+        <div class="call-info">
+            <p>Enter a number or press the emergency call button below.</p>
+        </div>
+
+        <div class="dial-display" id="dial-display">0000000000</div>
+
+        <div class="dial-pad">
+            <button class="dial-button">1</button>
+            <button class="dial-button">2</button>
+            <button class="dial-button">3</button>
+            <button class="dial-button">4</button>
+            <button class="dial-button">5</button>
+            <button class="dial-button">6</button>
+            <button class="dial-button">7</button>
+            <button class="dial-button">8</button>
+            <button class="dial-button">9</button>
+            <button class="dial-button">*</button>
+            <button class="dial-button">0</button>
+            <button class="dial-button">#</button>
+        </div>
+
+        <div class="call-actions">
+            <button class="btn btn-primary" id="call-now-btn">Call Now</button>
+        </div>
+    </div>
+</div>
+
+
+<!-- ============================
+     VIDEO CALL MODAL (ADVANCED)
+     ============================ -->
+<div class="video-call-modal" id="video-call-modal">
+    <div class="video-call-container">
+
+        <!-- Header -->
+        <div class="video-call-header">
+            <h2 class="video-call-title">Video Consultation</h2>
+            <button class="close-video-call" id="close-video-call">&times;</button>
+        </div>
+
+        <!-- Call Status -->
+        <div class="call-status" id="call-status">
+            Initializing camera...
+        </div>
+
+        <!-- Video Feed -->
+        <div class="video-feed" id="video-feed">
+            <div class="video-container">
+                <!-- Main Remote Video -->
+                <video id="remote-video" class="remote-video" autoplay playsinline></video>
+
+                <!-- Doctor Placeholder -->
+                <div class="video-placeholder" id="remote-video-placeholder">
+                    <i class="fas fa-user-md"></i>
+                    <p>Waiting for doctor…</p>
+                </div>
+
+                <!-- Local Preview -->
+                <div class="local-video-preview" id="local-video-preview">
+                    <video id="local-video" class="local-video" autoplay muted playsinline></video>
+                </div>
+            </div>
+        </div>
+
+        <!-- WhatsApp Info -->
+        <div class="whatsapp-info" id="whatsapp-info" style="display: none;">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp video call is ready</span>
+        </div>
+
+        <!-- Controls -->
+        <div class="call-controls">
+            <button class="call-control-btn mute" id="mute-btn"><i class="fas fa-microphone"></i></button>
+            <button class="call-control-btn video" id="video-btn"><i class="fas fa-video"></i></button>
+            <button class="call-control-btn whatsapp" id="whatsapp-btn"><i class="fab fa-whatsapp"></i></button>
+            <button class="call-control-btn end-call" id="end-call-btn"><i class="fas fa-phone-slash"></i></button>
+        </div>
+
+    </div>
+</div>
